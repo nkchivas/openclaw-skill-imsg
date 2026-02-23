@@ -1,0 +1,14 @@
+{
+  "name": "imsg",
+  "version": "1.0.0",
+  "description": "iMessage/SMS CLI for listing chats, history, and sending messages via Messages.app.",
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "created": "2026-02-23T11:46:00.722187",
+  "type": "system-skill",
+  "files": [
+    "SKILL.md"
+  ],
+  "file_count": 1,
+  "source": "OpenClaw Official"
+}
